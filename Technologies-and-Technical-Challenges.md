@@ -1,1 +1,4 @@
-Some tech stuff
+* AWS
+* Yelp API
+* Google Maps API
+* WebSocket
