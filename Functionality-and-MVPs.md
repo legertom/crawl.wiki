@@ -43,3 +43,17 @@ BONUS:
 
 Messaging between users
 * Users can message/chat other users
+
+# Wireframes
+* Splash page
+* Create new user
+* User profile
+* Create venue
+* Edit venue
+* Venue index page (with filter function)
+* Venue show page
+* Create crawl
+* Crawl show page
+* Edit crawl
+* Crawl index page (with filter function)
+
