@@ -12,8 +12,34 @@
 1. User Auth
 1. Heroku
 1. Itineraries CRUD
+* Users can view itineraries made by other users
+* Users can add multiple itineraries (if logged in)
+* Users can add venues to itineraries (if logged in)
+* Users can share itineraries with other users (if logged in)
+
 1. Venues 
-1. Comments CRUD
+* Users can view venues
+* Users can add a venue to Crawl (if logged in)
+* Users can favorite a venue (if logged in)
+* Users can add a venue to their itinerary (if logged in)
+
+1. Comments
+* Users can CRUD comments
+* Users can comment on itineraries if logged in
 1. Votes 
+
+* Users can up or down vote on itineraries if they are logged in
 1. Search
+* Users can search for itineraries 
+* Users can search for venues to add to itineraries
+* Users can search for other users by interest (BONUS)
+
+1. Follow
+* Users can follow other users
+
 1. Production README
+
+BONUS:
+
+Messaging between users
+* Users can message/chat other users
