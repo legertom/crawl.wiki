@@ -34,31 +34,34 @@
 * Users can search for venues to add to itineraries
 * Users can search for other users by interest (BONUS)
 
-1. Follow
-* Users can follow other users
+
 
 1. Production README
 
 BONUS:
-
-Messaging between users
+1. Follow
+* Users can follow other users
+1. Messaging between users
 * Users can message/chat other users
+1. Google Maps/Yelp API integration
 
 # Wireframes
 * Splash page
-Users
+## Users
 * Create new user
 * User profile
-Venues
+## Venues
 * Create venue
 * Venue index page (with filter function)
 * Venue show page
 * Edit venue
-Crawls
+## Crawls
 * Create crawl
 * Crawl index page (with filter function)
 * Crawl category pages (BONUS)
 * Crawl show page
 * Edit crawl
-
+## Messages
+* Create new message
+* Message index
 
