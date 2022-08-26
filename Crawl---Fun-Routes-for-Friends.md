@@ -2,4 +2,3 @@
 * Functionality and MVP
 * Technologies and Technical Challenges
 * Group Members and Work Breakdown
-(Proposal must have a day-by-day breakdown for each individual. See sample proposal for clarification._
