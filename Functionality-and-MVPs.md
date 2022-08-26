@@ -46,14 +46,19 @@ Messaging between users
 
 # Wireframes
 * Splash page
+Users
 * Create new user
 * User profile
+Venues
 * Create venue
-* Edit venue
 * Venue index page (with filter function)
 * Venue show page
+* Edit venue
+Crawls
 * Create crawl
+* Crawl index page (with filter function)
+* Crawl category pages (BONUS)
 * Crawl show page
 * Edit crawl
-* Crawl index page (with filter function)
+
 
