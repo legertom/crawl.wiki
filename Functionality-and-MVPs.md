@@ -1,4 +1,4 @@
-#Functionality
+# Functionality
 * Itineraries
 * Venues
 * Comments
@@ -8,7 +8,7 @@
 * Travel time calculation
 * Search/filter
 
-#MVPs
+# MVPs
 1. User Auth
 1. Heroku
 1. Itineraries CRUD
